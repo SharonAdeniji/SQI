@@ -1,0 +1,124 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.top-nav{
+    position: fixed;
+    top: 0px;
+    background-color: #ffffff;
+
+}
+.top-nav-content{
+    display: flex;
+}
+.links{
+    word-spacing: 20px;
+ }
+ .link-a{
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+ }
+ .bottom-part{
+    background-color: rgb(255, 254, 248);
+    margin-left: 100px;
+    margin-top: 100px;
+ }
+ .humans{
+    margin-top: -450px;
+    margin-left: 1100px;
+    width: 700px;
+ }
+main{
+    padding: 30px;
+    display: inline;
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    gap: 30px;
+    justify-content: center;
+    
+}
+.card1{
+    padding: 10px;
+    width: 500px;
+}
+.cardimg{
+    width: 450px;
+    height: 550px;
+}
+h4{
+    color: navy;
+    font-weight: 900;
+    font-size: 34px;
+}
+.imgtext p{
+    font-size: 20px;
+    color: rgb(188, 184, 184);
+}
+.card2{
+    padding: 10px;
+    width: 500px;
+}
+.card3{
+    padding: 10px;
+    width: 500px;
+}
+footer{
+    margin-top: 30px;
+    height: 100vh;
+    background-color: rgb(174, 162, 162);
+}
+.container{
+    margin-left: 300px;
+    margin-right: 300px;
+}
+.footernav{
+    display: flex;
+    gap: 900px; 
+    padding-top: 30px;
+}
+footer div .latestnews{
+    font-size: 40px;
+}
+footer div .readmore{
+    background-color: blue;
+    border-radius: 25px;
+    color: white;
+    width: 135px;
+    height: 60px;
+    margin-right: 900px;
+}
+.cardimg2{
+    width: 450px;
+    height: 400px;
+}
+.card4{
+    padding: 10px;
+    width: 500px;
+    background-color: white;
+}
+.card5{
+    padding: 10px;
+    width: 500px;
+    background-color: white;
+}
+.card6{
+    padding: 10px;
+    width: 500px;
+    background-color: white;
+}
+.lastcard{
+    margin-top: 50px;
+    display: flex;
+}
+.text2font{
+    font-weight: 700;
+    font-size: 30px;
+}
+.imgtext2 p{
+    font-size: 20px;
+    color: rgb(188, 184, 184);
+    background-color: white;
+}
